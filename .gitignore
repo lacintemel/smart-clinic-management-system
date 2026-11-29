@@ -7,3 +7,9 @@ __pycache__/
 FSE_26_Assignment Outline.docx.pdf
 erik-mclean-4JaWGHzlwvk-unsplash.jpg
 graham-ruttan-ScXGSS5a9BI-unsplash.jpg
+
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+/software_vulnerability_security_project/
